@@ -1,0 +1,2415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Women entrepreneurs - Punjab</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --primary: #6366f1;
+            --primary-light: #8b5cf6;
+            --secondary: #ec4899;
+            --accent: #06b6d4;
+            --dark: #0f0f23;
+            --darker: #0a0a14;
+            --light: #f1f5f9;
+            --glass: rgba(255, 255, 255, 0.08);
+            --glass-strong: rgba(255, 255, 255, 0.15);
+            --glass-border: rgba(255, 255, 255, 0.1);
+            --shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            --shadow-glow: 0 0 20px rgba(99, 102, 241, 0.3);
+            --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            --gradient: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            --gradient-dark: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 50%, #16213e 100%);
+
+            /* Light Mode Variables */
+            --light-primary: #7c3aed;
+            --light-primary-light: #a855f7;
+            --light-secondary: #db2777;
+            --light-accent: #0891b2;
+            --light-bg: #fefefe;
+            --light-text: #1e293b;
+            --light-glass: rgba(255, 255, 255, 0.25);
+            --light-glass-strong: rgba(255, 255, 255, 0.4);
+            --light-glass-border: rgba(255, 255, 255, 0.3);
+            --light-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.12);
+            --light-shadow-glow: 0 0 20px rgba(124, 58, 237, 0.2);
+            --light-gradient: linear-gradient(135deg, #e0f2fe 0%, #f3e8ff 50%, #fef3c7 100%);
+        }
+
+        /* Light Mode Styles */
+        body.light-mode {
+            background: var(--light-gradient);
+            color: var(--light-text);
+            position: relative;
+        }
+
+        body.light-mode::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+            background:
+                radial-gradient(circle at 20% 80%, rgba(139, 92, 246, 0.08) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(236, 72, 153, 0.08) 0%, transparent 50%),
+                radial-gradient(circle at 40% 40%, rgba(6, 182, 212, 0.08) 0%, transparent 50%),
+                radial-gradient(ellipse at 60% 10%, rgba(168, 85, 247, 0.06) 0%, transparent 60%),
+                radial-gradient(ellipse at 10% 60%, rgba(236, 72, 153, 0.06) 0%, transparent 60%);
+            filter: blur(120px);
+        }
+
+        body.light-mode::after {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+            background:
+                radial-gradient(ellipse at top left, rgba(124, 58, 237, 0.05) 0%, transparent 70%),
+                radial-gradient(ellipse at bottom right, rgba(6, 182, 212, 0.05) 0%, transparent 70%),
+                radial-gradient(circle at 70% 70%, rgba(236, 72, 153, 0.04) 0%, transparent 50%);
+            filter: blur(100px);
+            animation: floatSymbolsLight 25s ease-in-out infinite;
+        }
+
+        body::after {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+            background-image:
+                radial-gradient(circle at 10% 20%, rgba(139, 92, 246, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 90% 80%, rgba(236, 72, 153, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(6, 182, 212, 0.1) 0%, transparent 50%);
+            background-size: 300px 300px, 250px 250px, 400px 400px;
+            background-position: 10% 20%, 90% 80%, 50% 50%;
+            background-repeat: no-repeat;
+            animation: floatSymbols 20s ease-in-out infinite;
+        }
+
+        body::before {
+            content: '"Empowering Women, Building Futures"';
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(-45deg);
+            font-size: 2rem;
+            font-weight: 300;
+            color: rgba(255, 255, 255, 0.03);
+            pointer-events: none;
+            z-index: -1;
+            letter-spacing: 2px;
+            animation: quoteFade 8s ease-in-out infinite;
+        }
+
+        body.light-mode::before {
+            content: '"Strength in Unity, Power in Sisterhood"';
+            color: rgba(0, 0, 0, 0.02);
+            animation: quoteFadeLight 10s ease-in-out infinite;
+        }
+
+        body {
+            background: var(--gradient-dark);
+            color: var(--light);
+            min-height: 100vh;
+            padding: 20px;
+            background-attachment: fixed;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 30px;
+            background: var(--glass);
+            backdrop-filter: blur(20px);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            box-shadow: var(--shadow);
+            animation: slideDown 1s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+            animation: shimmer 3s infinite;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 10px;
+        }
+
+        /* Animated Mother-Child Logo */
+        .animated-logo {
+            width: 80px;
+            height: 80px;
+            position: relative;
+            animation: logoGlow 4s ease-in-out infinite alternate;
+        }
+
+        .mother-child-logo {
+            width: 100%;
+            height: 100%;
+            filter: drop-shadow(0 4px 8px rgba(139, 92, 246, 0.3));
+        }
+
+        /* Mother Figure Animations */
+        .mother-figure {
+            animation: motherGentle 6s ease-in-out infinite;
+        }
+
+        .mother-figure circle:nth-child(2) {
+            animation: headNod 8s ease-in-out infinite;
+        }
+
+        /* Child Figure Animations */
+        .child-figure {
+            animation: childPlayful 5s ease-in-out infinite;
+        }
+
+        .child-figure circle:nth-child(2) {
+            animation: childHeadTilt 7s ease-in-out infinite;
+        }
+
+        /* Love Symbol Animation */
+        .love-symbol {
+            animation: loveFloat 4s ease-in-out infinite;
+        }
+
+        .heart-pulse {
+            animation: heartBeat 2s ease-in-out infinite;
+        }
+
+        /* Protection Symbol Animation */
+        .protection-symbol {
+            animation: shieldProtect 6s ease-in-out infinite;
+        }
+
+        .shield-glow {
+            animation: shieldShine 3s ease-in-out infinite;
+        }
+
+        /* Light Mode Logo Adjustments */
+        body.light-mode .animated-logo {
+            filter: drop-shadow(0 4px 8px rgba(124, 58, 237, 0.2));
+        }
+
+        body.light-mode .mother-child-logo {
+            filter: drop-shadow(0 4px 12px rgba(124, 58, 237, 0.25));
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+            background: linear-gradient(to right, var(--accent), var(--secondary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .search-section {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            margin-bottom: 50px;
+            background: var(--glass);
+            backdrop-filter: blur(20px);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            padding: 30px;
+            box-shadow: var(--shadow);
+            animation: slideUp 1s ease;
+        }
+
+        .search-container {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .search-bar {
+            flex: 1;
+            min-width: 300px;
+            position: relative;
+        }
+
+        .search-bar input {
+            width: 100%;
+            padding: 18px 20px;
+            padding-left: 50px;
+            border: none;
+            border-radius: 50px;
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            color: var(--light);
+            font-size: 1.1rem;
+            transition: var(--transition);
+            box-shadow: var(--shadow);
+        }
+
+        .search-bar input:focus {
+            outline: none;
+            background: rgba(255, 255, 255, 0.15);
+            box-shadow: 0 0 0 2px var(--accent);
+        }
+
+        .search-bar i {
+            position: absolute;
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--accent);
+            font-size: 1.2rem;
+        }
+
+        .dropdown {
+            min-width: 250px;
+            position: relative;
+        }
+
+        .dropdown select {
+            width: 100%;
+            padding: 18px 20px;
+            border: none;
+            border-radius: 50px;
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            color: #ffeb3b; /* Changed text color to yellow for better visibility */
+            font-size: 1.1rem;
+            transition: var(--transition);
+            box-shadow: var(--shadow);
+            appearance: none;
+            cursor: pointer;
+        }
+
+        .dropdown select:focus {
+            outline: none;
+            background: rgba(255, 255, 255, 0.15);
+            box-shadow: 0 0 0 2px var(--accent);
+        }
+
+        .dropdown::after {
+            content: '\f078';
+            font-family: 'Font Awesome 5 Free';
+            font-weight: 900;
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--accent);
+            pointer-events: none;
+        }
+
+        /* Custom styling for dropdown options */
+        .dropdown select option {
+            background: rgba(40, 40, 70, 0.9);
+            color: #ffeb3b;
+            padding: 10px;
+        }
+
+        .results-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .ngo-card {
+            background: var(--glass-strong);
+            backdrop-filter: blur(20px);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 25px;
+            transition: var(--transition);
+            box-shadow: var(--shadow);
+            animation: fadeInUp 0.6s ease forwards;
+            position: relative;
+            overflow: hidden;
+            opacity: 0;
+        }
+
+        .ngo-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(to right, var(--primary), var(--accent), var(--secondary));
+            border-radius: 20px 20px 0 0;
+        }
+
+        .ngo-card::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            pointer-events: none;
+        }
+
+        .ngo-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3), var(--shadow-glow);
+            background: rgba(255, 255, 255, 0.12);
+        }
+
+        .ngo-card:hover::after {
+            opacity: 1;
+        }
+
+        .ngo-name {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .ngo-name i {
+            color: var(--secondary);
+        }
+
+        .ngo-city {
+            display: inline-block;
+            background: rgba(76, 201, 240, 0.2);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+        }
+
+        .ngo-focus {
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+
+        .ngo-details {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-top: 15px;
+        }
+
+        .ngo-details div {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.9rem;
+        }
+
+        .ngo-details i {
+            color: var(--accent);
+            width: 20px;
+        }
+
+        .ngo-details a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .ngo-details a:hover {
+            text-decoration: underline;
+        }
+
+        .chatbot {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 1000;
+        }
+
+        .chat-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transition: var(--transition);
+            animation: pulse 2s infinite;
+        }
+
+        .chat-icon:hover {
+            transform: scale(1.1);
+            background: var(--primary-light);
+        }
+
+        .chat-window {
+            position: absolute;
+            bottom: 80px;
+            right: 0;
+            width: 350px;
+            height: 450px;
+            background: var(--glass-strong);
+            backdrop-filter: blur(20px);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            display: none;
+            flex-direction: column;
+            overflow: hidden;
+            animation: slideIn 0.3s ease;
+        }
+
+        .chat-header {
+            padding: 15px 20px;
+            background: rgba(0, 0, 0, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .chat-header h3 {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .close-chat {
+            background: none;
+            border: none;
+            color: var(--light);
+            font-size: 1.2rem;
+            cursor: pointer;
+        }
+
+        .chat-messages {
+            flex: 1;
+            padding: 20px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .message {
+            padding: 12px 15px;
+            border-radius: 18px;
+            max-width: 80%;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .bot-message {
+            background: rgba(76, 201, 240, 0.2);
+            align-self: flex-start;
+            border-bottom-left-radius: 5px;
+        }
+
+        .user-message {
+            background: rgba(138, 43, 226, 0.3);
+            align-self: flex-end;
+            border-bottom-right-radius: 5px;
+        }
+
+        .chat-input {
+            display: flex;
+            padding: 15px;
+            background: rgba(0, 0, 0, 0.1);
+        }
+
+        .chat-input input {
+            flex: 1;
+            padding: 12px 15px;
+            border: none;
+            border-radius: 50px;
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--light);
+            font-size: 1rem;
+        }
+
+        .chat-input input:focus {
+            outline: none;
+        }
+
+        .send-btn {
+            background: var(--primary);
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            margin-left: 10px;
+            color: white;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .send-btn:hover {
+            background: var(--primary-light);
+        }
+
+        .no-results {
+            grid-column: 1 / -1;
+            text-align: center;
+            padding: 40px;
+            font-size: 1.2rem;
+            opacity: 0.7;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            border-top: 1px solid var(--glass-border);
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        /* Team Section */
+        .team-section {
+            margin: 60px 0;
+            text-align: center;
+        }
+
+        .team-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            background: linear-gradient(to right, var(--accent), var(--secondary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .team-section p {
+            font-size: 1.1rem;
+            opacity: 0.8;
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .team-member {
+            background: var(--glass-strong);
+            backdrop-filter: blur(20px);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 30px 20px;
+            text-align: center;
+            transition: var(--transition);
+            box-shadow: var(--shadow);
+            animation: fadeInUp 0.8s ease forwards;
+            opacity: 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .team-member::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(to right, var(--primary), var(--accent));
+        }
+
+        .team-member:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3), var(--shadow-glow);
+        }
+
+        .member-avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: var(--glass);
+            border: 3px solid var(--accent);
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            color: var(--accent);
+            box-shadow: var(--shadow-glow);
+            transition: var(--transition);
+        }
+
+        .member-avatar:hover {
+            transform: scale(1.1);
+        }
+
+        .member-name {
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--accent);
+        }
+
+        .member-role {
+            font-size: 1rem;
+            color: var(--secondary);
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+
+        .member-bio {
+            font-size: 0.95rem;
+            opacity: 0.8;
+            line-height: 1.5;
+        }
+
+        .member-social {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .member-social a {
+            color: var(--accent);
+            font-size: 1.2rem;
+            transition: var(--transition);
+        }
+
+        .member-social a:hover {
+            color: var(--secondary);
+            transform: scale(1.2);
+        }
+
+        .typing-indicator {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            padding: 10px 15px;
+            background: rgba(76, 201, 240, 0.2);
+            border-radius: 18px;
+            align-self: flex-start;
+            max-width: 60px;
+            margin-bottom: 10px;
+        }
+
+        .typing-dot {
+            width: 8px;
+            height: 8px;
+            background-color: var(--accent);
+            border-radius: 50%;
+            animation: typingAnimation 1.4s infinite ease-in-out;
+        }
+
+        .typing-dot:nth-child(1) {
+            animation-delay: -0.32s;
+        }
+
+        .typing-dot:nth-child(2) {
+            animation-delay: -0.16s;
+        }
+
+        /* Light Mode Component Styles */
+        body.light-mode header {
+            background: var(--light-glass);
+            backdrop-filter: blur(25px);
+            border: 1px solid var(--light-glass-border);
+            box-shadow: var(--light-shadow);
+            position: relative;
+            overflow: hidden;
+        }
+
+        body.light-mode header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            animation: shimmer 4s infinite;
+        }
+
+        body.light-mode .search-section {
+            background: var(--light-glass);
+            backdrop-filter: blur(25px);
+            border: 1px solid var(--light-glass-border);
+            box-shadow: var(--light-shadow);
+            position: relative;
+        }
+
+        body.light-mode .search-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            pointer-events: none;
+        }
+
+        body.light-mode .search-section:hover::before {
+            opacity: 1;
+        }
+
+        body.light-mode .search-bar input,
+        body.light-mode .dropdown select {
+            background: var(--light-glass);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--light-glass-border);
+            color: var(--light-text);
+            box-shadow: var(--light-shadow);
+        }
+
+        body.light-mode .search-bar input:focus,
+        body.light-mode .dropdown select:focus {
+            background: var(--light-glass-strong);
+            box-shadow: 0 0 0 2px var(--light-accent);
+        }
+
+        body.light-mode .ngo-card {
+            background: var(--light-glass-strong);
+            backdrop-filter: blur(25px);
+            border: 1px solid var(--light-glass-border);
+            box-shadow: var(--light-shadow);
+            position: relative;
+            overflow: hidden;
+        }
+
+        body.light-mode .ngo-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.15) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            pointer-events: none;
+        }
+
+        body.light-mode .ngo-card:hover {
+            background: rgba(255, 255, 255, 0.6);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15), var(--light-shadow-glow);
+            transform: translateY(-8px) scale(1.02);
+        }
+
+        body.light-mode .ngo-card:hover::before {
+            opacity: 1;
+        }
+
+        body.light-mode .team-member {
+            background: var(--light-glass-strong);
+            backdrop-filter: blur(25px);
+            border: 1px solid var(--light-glass-border);
+            box-shadow: var(--light-shadow);
+            position: relative;
+            overflow: hidden;
+        }
+
+        body.light-mode .team-member::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            pointer-events: none;
+        }
+
+        body.light-mode .team-member:hover {
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15), var(--light-shadow-glow);
+            transform: translateY(-10px);
+        }
+
+        body.light-mode .team-member:hover::before {
+            opacity: 1;
+        }
+
+        body.light-mode .team-section h2 {
+            background: linear-gradient(to right, var(--light-accent), var(--light-secondary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        body.light-mode .member-role {
+            color: var(--light-secondary);
+        }
+
+        body.light-mode .member-avatar {
+            background: var(--light-glass);
+            border-color: var(--light-accent);
+            box-shadow: var(--light-shadow-glow);
+            color: var(--light-accent);
+        }
+
+        body.light-mode .member-social a {
+            color: var(--light-accent);
+        }
+
+        body.light-mode .logo i {
+            background: var(--light-glass);
+            border: 1px solid var(--light-glass-border);
+            box-shadow: var(--light-shadow-glow);
+            color: var(--light-accent);
+        }
+
+        body.light-mode h1 {
+            background: linear-gradient(to right, var(--light-accent), var(--light-secondary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        body.light-mode .chat-window {
+            background: var(--light-glass-strong);
+            backdrop-filter: blur(20px);
+            border: 1px solid var(--light-glass-border);
+            box-shadow: var(--light-shadow);
+        }
+
+        body.light-mode .chat-header {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        body.light-mode .chat-messages {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        body.light-mode .message.bot-message {
+            background: rgba(6, 182, 212, 0.15);
+        }
+
+        body.light-mode .message.user-message {
+            background: rgba(124, 58, 237, 0.2);
+        }
+
+        body.light-mode .chat-input input {
+            background: var(--light-glass);
+            border: 1px solid var(--light-glass-border);
+            color: var(--light-text);
+        }
+
+        body.light-mode .send-btn {
+            background: var(--light-primary);
+        }
+
+        body.light-mode .send-btn:hover {
+            background: var(--light-primary-light);
+        }
+
+        body.light-mode footer {
+            border-top: 1px solid var(--light-glass-border);
+            color: var(--light-text);
+            opacity: 0.7;
+        }
+
+        /* Theme Toggle */
+        .theme-toggle {
+            position: fixed;
+            top: 30px;
+            right: 30px;
+            z-index: 1001;
+            width: 60px;
+            height: 30px;
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            border-radius: 15px;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: var(--shadow);
+            display: flex;
+            align-items: center;
+            padding: 0 3px;
+        }
+
+        .theme-toggle:hover {
+            background: var(--glass-strong);
+            box-shadow: var(--shadow-glow);
+        }
+
+        body.light-mode .theme-toggle {
+            background: var(--light-glass);
+            border: 1px solid var(--light-glass-border);
+            box-shadow: var(--light-shadow);
+        }
+
+        body.light-mode .theme-toggle:hover {
+            background: var(--light-glass-strong);
+            box-shadow: var(--light-shadow-glow);
+        }
+
+        .toggle-slider {
+            width: 24px;
+            height: 24px;
+            background: var(--accent);
+            border-radius: 50%;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 12px;
+            position: relative;
+        }
+
+        .toggle-slider::before {
+            content: '🌙';
+            position: absolute;
+            opacity: 1;
+            transition: opacity 0.3s ease;
+        }
+
+        .toggle-slider::after {
+            content: ☀️';
+            position: absolute;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        body.light-mode .toggle-slider {
+            background: var(--light-accent);
+            transform: translateX(30px);
+        }
+
+        body.light-mode .toggle-slider::before {
+            opacity: 0;
+        }
+
+        body.light-mode .toggle-slider::after {
+            opacity: 1;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(30px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @keyframes slideDown {
+            from { transform: translateY(-30px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        @keyframes shimmer {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(99, 102, 241, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(99, 102, 241, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(99, 102, 241, 0); }
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        /* Logo Animations */
+        @keyframes logoGlow {
+            0% { filter: drop-shadow(0 4px 8px rgba(139, 92, 246, 0.3)); }
+            100% { filter: drop-shadow(0 4px 12px rgba(139, 92, 246, 0.5)); }
+        }
+
+        @keyframes motherGentle {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            25% { transform: translateY(-2px) rotate(1deg); }
+            50% { transform: translateY(0px) rotate(0deg); }
+            75% { transform: translateY(1px) rotate(-0.5deg); }
+        }
+
+        @keyframes headNod {
+            0%, 100% { transform: rotate(0deg); }
+            50% { transform: rotate(3deg); }
+        }
+
+        @keyframes childPlayful {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            20% { transform: translateY(-3px) rotate(2deg); }
+            40% { transform: translateY(0px) rotate(0deg); }
+            60% { transform: translateY(-2px) rotate(-1deg); }
+            80% { transform: translateY(0px) rotate(0deg); }
+        }
+
+        @keyframes childHeadTilt {
+            0%, 100% { transform: rotate(0deg); }
+            30% { transform: rotate(-4deg); }
+            60% { transform: rotate(2deg); }
+        }
+
+        @keyframes loveFloat {
+            0%, 100% { transform: translateY(0px) scale(1); }
+            50% { transform: translateY(-3px) scale(1.1); }
+        }
+
+        @keyframes heartBeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+
+        @keyframes shieldProtect {
+            0%, 100% { transform: scale(1) rotate(0deg); }
+            50% { transform: scale(1.05) rotate(1deg); }
+        }
+
+        @keyframes shieldShine {
+            0%, 100% { opacity: 0.7; stroke: #06b6d4; }
+            50% { opacity: 1; stroke: #0891b2; }
+        }
+
+        @keyframes floatSymbols {
+            0%, 100% {
+                background-position: 10% 20%, 90% 80%, 50% 50%;
+            }
+            25% {
+                background-position: 15% 25%, 85% 75%, 55% 45%;
+            }
+            50% {
+                background-position: 20% 30%, 80% 70%, 60% 40%;
+            }
+            75% {
+                background-position: 15% 25%, 85% 75%, 55% 45%;
+            }
+        }
+
+        @keyframes floatSymbolsLight {
+            0%, 100% {
+                background-position: 10% 20%, 90% 80%, 50% 50%;
+            }
+            33% {
+                background-position: 20% 30%, 80% 70%, 40% 60%;
+            }
+            66% {
+                background-position: 15% 15%, 85% 85%, 60% 30%;
+            }
+        }
+
+        @keyframes quoteFade {
+            0%, 100% { opacity: 0.02; }
+            50% { opacity: 0.05; }
+        }
+
+        @keyframes quoteFadeLight {
+            0%, 100% { opacity: 0.01; }
+            50% { opacity: 0.03; }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .search-container {
+                flex-direction: column;
+            }
+            
+            .search-bar, .dropdown {
+                min-width: 100%;
+            }
+            
+            .results-section {
+                grid-template-columns: 1fr;
+            }
+            
+            .chat-window {
+                width: 300px;
+                right: -20px;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Theme Toggle -->
+    <div class="theme-toggle" id="themeToggle" title="Toggle Light/Dark Mode">
+        <div class="toggle-slider">
+            <i class="fas fa-moon"></i>
+        </div>
+    </div>
+
+    <div class="container">
+        <header>
+            <div class="logo">
+                <div class="animated-logo">
+                    <svg width="80" height="80" viewBox="0 0 80 80" class="mother-child-logo">
+                        <!-- Mother Figure -->
+                        <g class="mother-figure">
+                            <!-- Mother's Body -->
+                            <ellipse cx="35" cy="45" rx="12" ry="18" fill="#8b5cf6" opacity="0.8"/>
+                            <!-- Mother's Head -->
+                            <circle cx="35" cy="25" r="10" fill="#f3e8ff" stroke="#7c3aed" stroke-width="2"/>
+                            <!-- Mother's Hair -->
+                            <path d="M25 20 Q35 15 45 20 Q45 25 40 22 Q35 18 30 22 Q25 25 25 20" fill="#1e293b"/>
+                            <!-- Mother's Eyes -->
+                            <circle cx="32" cy="23" r="1.5" fill="#1e293b"/>
+                            <circle cx="38" cy="23" r="1.5" fill="#1e293b"/>
+                            <!-- Mother's Smile -->
+                            <path d="M30 28 Q35 32 40 28" stroke="#1e293b" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                        </g>
+
+                        <!-- Child Figure -->
+                        <g class="child-figure">
+                            <!-- Child's Body -->
+                            <ellipse cx="55" cy="50" rx="8" ry="12" fill="#ec4899" opacity="0.8"/>
+                            <!-- Child's Head -->
+                            <circle cx="55" cy="35" r="7" fill="#fce7f3" stroke="#db2777" stroke-width="1.5"/>
+                            <!-- Child's Hair -->
+                            <path d="M48 32 Q55 28 62 32 Q62 35 58 33 Q55 30 52 33 Q48 35 48 32" fill="#1e293b"/>
+                            <!-- Child's Eyes -->
+                            <circle cx="53" cy="33" r="1" fill="#1e293b"/>
+                            <circle cx="57" cy="33" r="1" fill="#1e293b"/>
+                            <!-- Child's Smile -->
+                            <path d="M52 37 Q55 39 58 37" stroke="#1e293b" stroke-width="1" fill="none" stroke-linecap="round"/>
+                        </g>
+
+                        <!-- Connecting Heart/Love Symbol -->
+                        <g class="love-symbol">
+                            <path d="M35 35 Q30 30 35 25 Q40 30 35 35 Q35 30 30 25 Q25 30 30 35 Q35 40 40 35 Q45 30 40 25 Q35 20 30 25"
+                                  fill="#ef4444" opacity="0.6" class="heart-pulse"/>
+                        </g>
+
+                        <!-- NGO Shield/Protection Symbol -->
+                        <g class="protection-symbol">
+                            <path d="M40 15 L50 25 L50 35 L40 45 L30 35 L30 25 Z"
+                                  fill="none" stroke="#06b6d4" stroke-width="2" opacity="0.7" class="shield-glow"/>
+                            <!-- Small heart in shield -->
+                            <path d="M40 28 Q38 26 40 24 Q42 26 40 28 Q40 26 38 24 Q36 26 38 28 Q40 30 42 28 Q44 26 42 24 Q40 22 38 24"
+                                  fill="#ef4444" opacity="0.8"/>
+                        </g>
+                    </svg>
+                </div>
+            </div>
+            <h1>Women Entrepreneurs - udaan connect</h1>
+            <p class="tagline">Empowering Women Entrepreneurs Across Punjab. Find NGOs supporting for digital literacy education, and family welfare.</p>
+        </header>
+
+        <section class="search-section">
+            <div class="search-container">
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Search for NGOs by name or focus area...">
+                </div>
+                <div class="dropdown">
+                    <select id="districtSelect">
+                        <option value="">All Districts</option>
+                        <option value="Amritsar">Amritsar</option>
+                        <option value="Jalandhar">Jalandhar</option>
+                        <option value="Ludhiana">Ludhiana</option>
+                        <option value="Patiala">Patiala</option>
+                        <option value="Bathinda">Bathinda</option>
+                        <option value="Pathankot">Pathankot</option>
+                        <option value="Hoshiarpur">Hoshiarpur</option>
+                        <option value="Moga">Moga</option>
+                        <option value="Firozpur">Firozpur</option>
+                        <option value="Sangrur">Sangrur</option>
+                        <option value="Faridkot">Faridkot</option>
+                        <option value="Fatehgarh Sahib">Fatehgarh Sahib</option>
+                        <option value="Rupnagar">Rupnagar</option>
+                        <option value="Shaheed Bhagat Singh Nagar">Shaheed Bhagat Singh Nagar</option>
+                        <option value="Sri Muktsar Sahib">Sri Muktsar Sahib</option>
+                        <option value="Tarn Taran">Tarn Taran</option>
+                        <option value="Barnala">Barnala</option>
+                        <option value="Sahibzada Ajit Singh Nagar">Sahibzada Ajit Singh Nagar</option>
+                        <option value="Fazilka">Fazilka</option>
+                        <option value="Gurdaspur">Gurdaspur</option>
+                        <option value="Kapurthala">Kapurthala</option>
+                        <option value="Malerkotla">Malerkotla</option>
+                        <option value="Mansa">Mansa</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <section class="results-section" id="resultsContainer">
+            <!-- NGO cards will be dynamically inserted here -->
+        </section>
+
+        <!-- Team Section -->
+        <section class="team-section">
+            <h2>Meet Our Team</h2>
+            <p>Passionate individuals dedicated to connecting communities with NGOs across Punjab</p>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3 class="member-name">vamsi siva ganesh seelam</h3>
+                    <p class="member-role">Founder & CEO</p>
+                    <p class="member-bio">Visionary leader with 15+ years in social impact initiatives, driving the mission to connect NGOs with communities across Punjab.</p>
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="member-name">vamsi siva ganesh seelam</h3>
+                    <p class="member-role">Lead Developer</p>
+                    <p class="member-bio">Full-stack developer passionate about creating accessible platforms that empower social change and community engagement.</p>
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3 class="member-name">vamsi siva ganesh seelam</h3>
+                    <p class="member-role">Research Coordinator</p>
+                    <p class="member-bio">Dedicated researcher ensuring our database remains comprehensive and up-to-date with the latest NGO information across Punjab.</p>
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-researchgate"></i></a>
+                        <a href="#"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="member-name">vamsi siva ganesh seelam</h3>
+                    <p class="member-role">Community Manager</p>
+                    <p class="member-bio">Community engagement specialist working to build bridges between NGOs and the communities they serve throughout Punjab.</p>
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 class="member-name">vamsi siva ganesh seelam</h3>
+                    <p class="member-role">UI/UX Designer</p>
+                    <p class="member-bio">Creative designer crafting intuitive and beautiful interfaces that make finding NGOs effortless and enjoyable for users.</p>
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-dribbble"></i></a>
+                        <a href="#"><i class="fab fa-behance"></i></a>
+                        <a href="#"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="member-name">vamsi siva ganesh seelam</h3>
+                    <p class="member-role">Data Analyst</p>
+                    <p class="member-bio">Data-driven professional analyzing NGO impact and user engagement to continuously improve our platform and services.</p>
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>Punjab NGO Finder &copy; 2025 | Empowering Communities Through Connection</p>
+        </footer>
+    </div>
+
+    <div class="chatbot">
+        <div class="chat-icon" id="chatIcon">
+            <i class="fas fa-comments"></i>
+        </div>
+        <div class="chat-window" id="chatWindow">
+            <div class="chat-header">
+                <h3><i class="fas fa-robot"></i> NGO Assistant</h3>
+                <button class="close-chat" id="closeChat"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    Hello! I'm your AI assistant powered by Gemini. I can help you find NGOs in Punjab and answer questions about their services. How can I assist you today?
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" id="chatInput" placeholder="Ask about NGOs in Punjab...">
+                <button class="send-btn" id="sendMessage"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // NGO Data
+        const ngos = [
+            {
+                "name": "Grow Billion Trees Foundation",
+                "city": "Jalandhar",
+                "focus": "Environment, Tree Plantation",
+                "address": "Jalandhar City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": "growbilliontrees.com"
+            },
+            {
+                "name": "Helping Hands Society",
+                "city": "Jalandhar",
+                "focus": "Education, Healthcare",
+                "address": "Jalandhar City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Jalandhar Animal Welfare Society",
+                "city": "Jalandhar",
+                "focus": "Animal welfare, Rescue",
+                "address": "Jalandhar City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Women Empowerment Foundation",
+                "city": "Jalandhar",
+                "focus": "Women Empowerment",
+                "address": "Jalandhar City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Smile Foundation Jalandhar",
+                "city": "Jalandhar",
+                "focus": "Women/Child Empowerment",
+                "address": "Jalandhar City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": "smilefoundationindia.org"
+            },
+            {
+                "name": "Indian Red Cross Society Jalandhar",
+                "city": "Jalandhar",
+                "focus": "Health, Disaster Relief",
+                "address": "Lajpat Nagar, Main Road, Jalandhar 144001",
+                "phone": "0181-2224366",
+                "email": "redcrossjal4@yahoo.co.in",
+                "website": null
+            },
+            {
+                "name": "Pahal NGO",
+                "city": "Jalandhar",
+                "focus": "Community Welfare",
+                "address": "36, New Vivekanand Park, Maqsudan, Jalandhar",
+                "phone": "0181-2672184",
+                "email": "pahalasadi@gmail.com",
+                "website": null
+            },
+            {
+                "name": "Youth Football Club Rurka Kalan",
+                "city": "Jalandhar",
+                "focus": "Youth, Sports",
+                "address": "Youth & Sports Complex, Rurka Kalan, Jalandhar",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Navjeevan Charitable Society",
+                "city": "Jalandhar",
+                "focus": "Children, Health, Women, Vocational",
+                "address": "Plot 256-257 Karol Bagh, Chogitty, Jalandhar",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "District Deaddiction Society",
+                "city": "Jalandhar",
+                "focus": "Health, Addiction Recovery",
+                "address": "Civil Hospital, Near Jyoti Chowk, Jalandhar",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Jalandhar Welfare Society",
+                "city": "Jalandhar",
+                "focus": "Awareness, Health, Education, Uplift",
+                "address": "7-A Old Jawahar Nagar, Ladowali Rd, Jalandhar 144001",
+                "phone": "0181-2456150",
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Mata Pushpa Gujral Nari Niketan",
+                "city": "Jalandhar",
+                "focus": "Women Welfare, Vocational Training",
+                "address": "Nakodar Road, Jalandhar 144003",
+                "phone": "0181-2207320",
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "NRI Sabha Punjab",
+                "city": "Jalandhar",
+                "focus": "NRI Welfare, Advocacy",
+                "address": "Divisional Comm. Office, Jalandhar City",
+                "phone": "0181-2227644",
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Global Institute for Childhood Disability",
+                "city": "Amritsar",
+                "focus": "Disability Education",
+                "address": "58 Lawrence Road, Amritsar",
+                "phone": "9417294911",
+                "email": null,
+                "website": "gicdamritsar.org"
+            },
+            {
+                "name": "All India Women's Conference Amritsar",
+                "city": "Amritsar",
+                "focus": "Women Empowerment & Education",
+                "address": "New Ranjit Pura, Amritsar 143105",
+                "phone": "98724-65799",
+                "email": null,
+                "website": "lks.co.in"
+            },
+            {
+                "name": "Can Care Foundation",
+                "city": "Amritsar",
+                "focus": "Poor, Cancer, Underprivileged",
+                "address": "493, Basant Avenue, Amritsar 143001",
+                "phone": "9872278850",
+                "email": null,
+                "website": "cancare.co.in"
+            },
+            {
+                "name": "Indian Red Cross Society Amritsar",
+                "city": "Amritsar",
+                "focus": "Health, Shelter, Education",
+                "address": "385 Green Avenue, Old Jail Rd, Amritsar",
+                "phone": "183-2500598",
+                "email": null,
+                "website": "redcrossamritsar.com"
+            },
+            {
+                "name": "Mission India Welfare Foundation",
+                "city": "Amritsar",
+                "focus": "Disabled, Social Development",
+                "address": "S.G.Enclave, Phase-1, Majitha Rd, Amritsar 143001",
+                "phone": "9971231020",
+                "email": null,
+                "website": "miwfoundation.org"
+            },
+            {
+                "name": "Society Education Environment & Protection of Animals",
+                "city": "Amritsar",
+                "focus": "Animal, Environment, Education",
+                "address": "131, Pratap Nagar, Opp Main Gurudwara, Amritsar 143001",
+                "phone": "0183-2555714",
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Amritsar Education Society And Research Institute",
+                "city": "Amritsar",
+                "focus": "Education, Research",
+                "address": "72 Sector 4, Amritsar",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Akhil Bhartiya Rudra Sena Trust",
+                "city": "Amritsar",
+                "focus": "Social Welfare",
+                "address": "4038, Gali Maksood Chaudhary, Bazar Munshian, Amritsar",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Amritsar Vikas Manch",
+                "city": "Amritsar",
+                "focus": "Local Community Development",
+                "address": "253 Ajit Nagar, Amritsar 143006",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Godwill Health & Social Welfare Society",
+                "city": "Amritsar",
+                "focus": "Health, Social Welfare",
+                "address": "1863, Gali Arorian, Hall Bazar, Amritsar 143001",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Guru Arjan Dev Institute Of Dev Studies",
+                "city": "Amritsar",
+                "focus": "Social Research, Dev Studies",
+                "address": "14 Preet Avenue, Majitha Rd, Amritsar 143008",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Shaheed Banta Singh Sanghwal Welfare Trust",
+                "city": "Jalandhar",
+                "focus": "Women's Health/Family Welfare",
+                "address": "Janta Hospital, Jalandhar",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Jandiala Lok Bhalai Manch",
+                "city": "Jandiala/Jalandhar",
+                "focus": "Community, Mortuary, Plantations",
+                "address": "V&PO Jandiala, Distt Jalandhar",
+                "phone": "1826-275030",
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Volunteers for Social Justice",
+                "city": "Phillaur Dist/Jalandhar",
+                "focus": "Policy, Human Rights",
+                "address": "Near Mandir Passian, Near Bazar Phillaur, Jalandhar",
+                "phone": "1826-222432",
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Lok Kalyan Samiti",
+                "city": "Amritsar",
+                "focus": "Social Welfare",
+                "address": "Amritsar City, Punjab",
+                "phone": "9872465799",
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Sawera",
+                "city": "Amritsar",
+                "focus": "Women Empowerment, Rural Advancement",
+                "address": "D-17/1214 Anand Building, Chowk Chheharta, Amritsar",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Pingalwara Charitable Society",
+                "city": "Amritsar",
+                "focus": "Charity, Poverty, Disability",
+                "address": "Amritsar City, Punjab",
+                "phone": "0183-2584713",
+                "email": null,
+                "website": "pingalwara.org"
+            },
+            {
+                "name": "Baba Farid Centre for Special Children",
+                "city": "Faridkot",
+                "focus": "Special Needs Children, Education",
+                "address": "Faridkot, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Guru Gobind Singh Study Circle",
+                "city": "Patiala",
+                "focus": "Education, Cultural Preservation",
+                "address": "Patiala City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Bhai Ghanaiya Ji Sewa Society",
+                "city": "Ludhiana",
+                "focus": "Free Kitchen, Community Service",
+                "address": "Ludhiana City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Sewa Bharti Punjab",
+                "city": "Ludhiana",
+                "focus": "Rural Development, Education",
+                "address": "Ludhiana City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Divya Jyoti Charitable Trust",
+                "city": "Ludhiana",
+                "focus": "Healthcare, Education",
+                "address": "Ludhiana City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Sikh Welfare Society",
+                "city": "Ludhiana",
+                "focus": "Community Welfare, Education",
+                "address": "Ludhiana City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Baba Deep Singh Charitable Hospital",
+                "city": "Ludhiana",
+                "focus": "Healthcare, Free Medical Services",
+                "address": "Ludhiana City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Guru Nanak Dev Charitable Hospital",
+                "city": "Ludhiana",
+                "focus": "Healthcare, Free Treatment",
+                "address": "Ludhiana City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Khalsa Aid International",
+                "city": "Ludhiana",
+                "focus": "Disaster Relief, Humanitarian Aid",
+                "address": "Ludhiana City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": "khalsaaid.org"
+            },
+            {
+                "name": "Sewa International",
+                "city": "Ludhiana",
+                "focus": "Community Service, Education",
+                "address": "Ludhiana City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Guru Ram Das Charitable Hospital",
+                "city": "Ludhiana",
+                "focus": "Healthcare, Free Medical Care",
+                "address": "Ludhiana City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Bhai Balmukund Charitable Trust",
+                "city": "Ludhiana",
+                "focus": "Education, Healthcare",
+                "address": "Ludhiana City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Sant Isher Singh Ji Charitable Trust",
+                "city": "Ludhiana",
+                "focus": "Free Kitchen, Community Service",
+                "address": "Ludhiana City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Guru Hargobind Sahib Charitable Hospital",
+                "city": "Ludhiana",
+                "focus": "Healthcare, Free Services",
+                "address": "Ludhiana City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Baba Farid Medical Foundation",
+                "city": "Bathinda",
+                "focus": "Healthcare, Medical Aid",
+                "address": "Bathinda City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Guru Gobind Singh Medical College Society",
+                "city": "Faridkot",
+                "focus": "Medical Education, Healthcare",
+                "address": "Faridkot City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Baba Banda Singh Bahadur Engineering College Society",
+                "city": "Fatehgarh Sahib",
+                "focus": "Technical Education",
+                "address": "Fatehgarh Sahib, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Sant Baba Bhag Singh University",
+                "city": "Jalandhar",
+                "focus": "Higher Education",
+                "address": "Jalandhar City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Guru Nanak Dev University Society",
+                "city": "Amritsar",
+                "focus": "Higher Education, Research",
+                "address": "Amritsar City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": "gndu.ac.in"
+            },
+            {
+                "name": "Punjab Agricultural University Society",
+                "city": "Ludhiana",
+                "focus": "Agricultural Education, Research",
+                "address": "Ludhiana City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": "pau.edu"
+            },
+            {
+                "name": "Dr. B.R. Ambedkar National Institute of Technology Society",
+                "city": "Jalandhar",
+                "focus": "Technical Education",
+                "address": "Jalandhar City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Indian Institute of Technology Ropar Society",
+                "city": "Rupnagar",
+                "focus": "Technical Education, Research",
+                "address": "Rupnagar, Punjab",
+                "phone": null,
+                "email": null,
+                "website": "iitrpr.ac.in"
+            },
+            {
+                "name": "Thapar Institute of Engineering & Technology",
+                "city": "Patiala",
+                "focus": "Engineering Education",
+                "address": "Patiala City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": "thapar.edu"
+            },
+            {
+                "name": "Lovely Professional University Society",
+                "city": "Jalandhar",
+                "focus": "Higher Education",
+                "address": "Jalandhar City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": "lpu.in"
+            },
+            {
+                "name": "Chitkara University Society",
+                "city": "Rajpura",
+                "focus": "Higher Education",
+                "address": "Rajpura, Punjab",
+                "phone": null,
+                "email": null,
+                "website": "chitkara.edu.in"
+            },
+            {
+                "name": "Punjab Technical University Society",
+                "city": "Jalandhar",
+                "focus": "Technical Education",
+                "address": "Jalandhar City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Guru Nanak Institute of Management & Technology",
+                "city": "Ludhiana",
+                "focus": "Management Education",
+                "address": "Ludhiana City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Arya College Society",
+                "city": "Ludhiana",
+                "focus": "Higher Education",
+                "address": "Ludhiana City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "KC College of Engineering & IT",
+                "city": " Nawanshahr",
+                "focus": "Engineering Education",
+                "address": "Nawanshahr, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Rayat Bahra University",
+                "city": "Mohali",
+                "focus": "Higher Education",
+                "address": "Mohali, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Chandigarh University Society",
+                "city": "Mohali",
+                "focus": "Higher Education",
+                "address": "Mohali, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Sri Guru Granth Sahib World University",
+                "city": "Fatehgarh Sahib",
+                "focus": "Higher Education",
+                "address": "Fatehgarh Sahib, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Guru Kashi University",
+                "city": "Talwandi Sabo",
+                "focus": "Higher Education",
+                "address": "Talwandi Sabo, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Desh Bhagat University",
+                "city": "Mandi Gobindgarh",
+                "focus": "Higher Education",
+                "address": "Mandi Gobindgarh, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Baba Farid University of Health Sciences",
+                "city": "Faridkot",
+                "focus": "Medical Education",
+                "address": "Faridkot City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Punjab University Society",
+                "city": "Patiala",
+                "focus": "Higher Education, Research",
+                "address": "Patiala City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Punjabi University Society",
+                "city": "Patiala",
+                "focus": "Higher Education, Cultural Studies",
+                "address": "Patiala City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Maharaja Ranjit Singh Punjab Technical University",
+                "city": "Bathinda",
+                "focus": "Technical Education",
+                "address": "Bathinda City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Guru Angad Dev Veterinary & Animal Sciences University",
+                "city": "Ludhiana",
+                "focus": "Veterinary Education",
+                "address": "Ludhiana City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Punjab State Council for Science & Technology",
+                "city": "Chandigarh",
+                "focus": "Science & Technology Research",
+                "address": "Chandigarh, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Punjab Biotechnology Incubator",
+                "city": "Mohali",
+                "focus": "Biotechnology Research",
+                "address": "Mohali, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Central University of Punjab",
+                "city": "Bathinda",
+                "focus": "Higher Education, Research",
+                "address": "Bathinda City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Indian Institute of Science Education and Research",
+                "city": "Mohali",
+                "focus": "Science Education, Research",
+                "address": "Mohali, Punjab",
+                "phone": null,
+                "email": null,
+                "website": "iisermohali.ac.in"
+            },
+            {
+                "name": "Post Graduate Institute of Medical Education & Research",
+                "city": "Chandigarh",
+                "focus": "Medical Education, Research",
+                "address": "Chandigarh, Punjab",
+                "phone": null,
+                "email": null,
+                "website": "pgimer.edu.in"
+            },
+            {
+                "name": "Guru Gobind Singh Medical College Society",
+                "city": "Faridkot",
+                "focus": "Medical Education",
+                "address": "Faridkot City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Dayanand Medical College & Hospital",
+                "city": "Ludhiana",
+                "focus": "Medical Education, Healthcare",
+                "address": "Ludhiana City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Christian Medical College",
+                "city": "Ludhiana",
+                "focus": "Medical Education, Healthcare",
+                "address": "Ludhiana City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": "cmcludhiana.in"
+            },
+            {
+                "name": "Sri Guru Ram Das Institute of Medical Sciences & Research",
+                "city": "Amritsar",
+                "focus": "Medical Education, Research",
+                "address": "Amritsar City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Women's Welfare Society Punjab",
+                "city": "Chandigarh",
+                "focus": "Women Empowerment, Legal Aid",
+                "address": "Chandigarh, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Mother & Child Health Foundation",
+                "city": "Amritsar",
+                "focus": "Maternal Health, Child Welfare",
+                "address": "Amritsar City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Punjab Women's Development Corporation",
+                "city": "Chandigarh",
+                "focus": "Women Entrepreneurship, Skill Development",
+                "address": "Chandigarh, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Sakhi Women's Centre",
+                "city": "Ludhiana",
+                "focus": "Domestic Violence Support, Counseling",
+                "address": "Ludhiana City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Beti Bachao Beti Padhao Punjab",
+                "city": "Multiple Cities",
+                "focus": "Girl Child Education, Gender Equality",
+                "address": "Across Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Working Women's Forum",
+                "city": "Jalandhar",
+                "focus": "Working Women Support, Child Care",
+                "address": "Jalandhar City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Single Mothers Association",
+                "city": "Amritsar",
+                "focus": "Single Parent Support, Financial Aid",
+                "address": "Amritsar City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Pregnancy Aid Centre",
+                "city": "Ludhiana",
+                "focus": "Prenatal Care, Counseling",
+                "address": "Ludhiana City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            },
+            {
+                "name": "Women Farmers Network",
+                "city": "Patiala",
+                "focus": "Women in Agriculture, Training",
+                "address": "Patiala City, Punjab",
+                "phone": null,
+                "email": null,
+                "website": null
+            }
+        ];
+
+        // DOM Elements
+        const searchInput = document.getElementById('searchInput');
+        const districtSelect = document.getElementById('districtSelect');
+        const resultsContainer = document.getElementById('resultsContainer');
+        const chatIcon = document.getElementById('chatIcon');
+        const chatWindow = document.getElementById('chatWindow');
+        const closeChat = document.getElementById('closeChat');
+        const chatMessages = document.getElementById('chatMessages');
+        const chatInput = document.getElementById('chatInput');
+        const sendMessage = document.getElementById('sendMessage');
+        const themeToggle = document.getElementById('themeToggle');
+        const toggleSlider = themeToggle.querySelector('.toggle-slider');
+
+        // Theme Toggle Functionality
+        let isLightMode = localStorage.getItem('theme') === 'light';
+
+        function updateTheme() {
+            const body = document.body;
+            const icon = toggleSlider.querySelector('i');
+
+            if (isLightMode) {
+                body.classList.add('light-mode');
+                icon.className = 'fas fa-sun';
+                localStorage.setItem('theme', 'light');
+            } else {
+                body.classList.remove('light-mode');
+                icon.className = 'fas fa-moon';
+                localStorage.setItem('theme', 'dark');
+            }
+        }
+
+        // Initialize theme
+        updateTheme();
+
+        // Theme toggle event listener
+        themeToggle.addEventListener('click', () => {
+            isLightMode = !isLightMode;
+            updateTheme();
+        });
+
+        // Gemini API Configuration
+        const GEMINI_API_KEY = "AIzaSyCfMjtVvqxQvS5tx_LEC3wQrEWSgbt1HV8";
+        const GEMINI_API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-pro:generateContent?key=${GEMINI_API_KEY}`;
+
+        // Display all NGOs initially
+        displayNGOs(ngos);
+
+        // Search functionality
+        searchInput.addEventListener('input', filterNGOs);
+        districtSelect.addEventListener('change', filterNGOs);
+
+        function filterNGOs() {
+            const searchTerm = searchInput.value.toLowerCase();
+            const selectedDistrict = districtSelect.value;
+            
+            const filteredNGOs = ngos.filter(ngo => {
+                const matchesSearch = ngo.name.toLowerCase().includes(searchTerm) || 
+                                     ngo.focus.toLowerCase().includes(searchTerm);
+                const matchesDistrict = selectedDistrict === '' || ngo.city === selectedDistrict;
+                
+                return matchesSearch && matchesDistrict;
+            });
+            
+            displayNGOs(filteredNGOs);
+        }
+
+        function displayNGOs(ngosToDisplay) {
+            resultsContainer.innerHTML = '';
+            
+            if (ngosToDisplay.length === 0) {
+                resultsContainer.innerHTML = '<div class="no-results">No NGOs found matching your criteria. Try a different search.</div>';
+                return;
+            }
+            
+            ngosToDisplay.forEach((ngo, index) => {
+                const ngoCard = document.createElement('div');
+                ngoCard.className = 'ngo-card';
+                ngoCard.style.animationDelay = `${index * 0.1}s`;
+                
+                ngoCard.innerHTML = `
+                    <h3 class="ngo-name"><i class="fas fa-hands-helping"></i> ${ngo.name}</h3>
+                    <span class="ngo-city">${ngo.city}</span>
+                    <p class="ngo-focus"><strong>Focus:</strong> ${ngo.focus}</p>
+                    <div class="ngo-details">
+                        <div><i class="fas fa-map-marker-alt"></i> ${ngo.address}</div>
+                        ${ngo.phone ? `<div><i class="fas fa-phone"></i> ${ngo.phone}</div>` : ''}
+                        ${ngo.email ? `<div><i class="fas fa-envelope"></i> ${ngo.email}</div>` : ''}
+                        ${ngo.website ? `<div><i class="fas fa-globe"></i> <a href="https://${ngo.website}" target="_blank">${ngo.website}</a></div>` : ''}
+                    </div>
+                `;
+                
+                resultsContainer.appendChild(ngoCard);
+            });
+        }
+
+        // Chat functionality
+        chatIcon.addEventListener('click', () => {
+            chatWindow.style.display = 'flex';
+        });
+
+        closeChat.addEventListener('click', () => {
+            chatWindow.style.display = 'none';
+        });
+
+        sendMessage.addEventListener('click', sendChatMessage);
+        chatInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                sendChatMessage();
+            }
+        });
+
+        async function sendChatMessage() {
+            const message = chatInput.value.trim();
+            if (message === '') return;
+            
+            // Add user message
+            addMessage(message, 'user');
+            chatInput.value = '';
+            
+            // Show typing indicator
+            const typingIndicator = document.createElement('div');
+            typingIndicator.className = 'typing-indicator';
+            typingIndicator.innerHTML = `
+                <div class="typing-dot"></div>
+                <div class="typing-dot"></div>
+                <div class="typing-dot"></div>
+            `;
+            chatMessages.appendChild(typingIndicator);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+            
+            try {
+                // Call Gemini API
+                const response = await fetch(GEMINI_API_URL, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        contents: [{
+                            parts: [{
+                                text: `You are an AI assistant for a Punjab NGO Finder website. 
+                                The user is asking: "${message}". 
+                                Please provide a helpful response focusing on NGOs in Punjab, especially in Amritsar and Jalandhar. 
+                                Keep your response concise and informative.`
+                            }]
+                        }]
+                    })
+                });
+                
+                const data = await response.json();
+                
+                // Remove typing indicator
+                chatMessages.removeChild(typingIndicator);
+                
+                // Extract and display the response
+                if (data.candidates && data.candidates[0].content.parts[0].text) {
+                    const botResponse = data.candidates[0].content.parts[0].text;
+                    addMessage(botResponse, 'bot');
+                } else {
+                    addMessage("I'm sorry, I couldn't process your request at the moment. Please try again later.", 'bot');
+                }
+            } catch (error) {
+                console.error('Error calling Gemini API:', error);
+                
+                // Remove typing indicator
+                chatMessages.removeChild(typingIndicator);
+                
+                // Fallback response if API fails
+                let fallbackResponse = "I'm an AI assistant designed to help you find NGOs in Punjab. ";
+                
+                if (message.toLowerCase().includes('amritsar')) {
+                    fallbackResponse += "I see you're interested in Amritsar. There are several NGOs there focusing on women empowerment, health, and social welfare.";
+                } else if (message.toLowerCase().includes('jalandhar')) {
+                    fallbackResponse += "Jalandhar has many NGOs working in areas like education, healthcare, and women empowerment.";
+                } else if (message.toLowerCase().includes('women')) {
+                    fallbackResponse += "There are several NGOs in Punjab focusing on women empowerment, such as Women Empowerment Foundation in Jalandhar and All India Women's Conference in Amritsar.";
+                } else if (message.toLowerCase().includes('health')) {
+                    fallbackResponse += "For health-related NGOs, you might want to check out Indian Red Cross Society in both Amritsar and Jalandhar, or Can Care Foundation in Amritsar.";
+                } else {
+                    fallbackResponse += "You can use the search bar above to find NGOs by name or focus area, or filter by district using the dropdown menu.";
+                }
+                
+                addMessage(fallbackResponse, 'bot');
+            }
+        }
+
+        function addMessage(text, sender) {
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `message ${sender}-message`;
+            messageDiv.textContent = text;
+            chatMessages.appendChild(messageDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+
+        // Team member animations
+        document.addEventListener('DOMContentLoaded', () => {
+            const teamMembers = document.querySelectorAll('.team-member');
+            teamMembers.forEach((member, index) => {
+                member.style.animationDelay = `${index * 0.2}s`;
+            });
+        });
+    </script>
+</body>
+</html>
